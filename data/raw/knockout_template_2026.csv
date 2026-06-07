@@ -1,0 +1,33 @@
+match_no,round,local_date,local_time,slot_a,slot_b,venue,city,country,source_url
+73,R32,2026-06-28,12:00,2A,2B,SoFi Stadium,Inglewood,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+74,R32,2026-06-29,16:30,1E,3ABCDF,Gillette Stadium,Foxborough,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+75,R32,2026-06-29,19:00,1F,2C,Estadio BBVA,Guadalupe,Mexico,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+76,R32,2026-06-29,12:00,1C,2F,NRG Stadium,Houston,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+77,R32,2026-06-30,17:00,1I,3CDFGH,MetLife Stadium,East Rutherford,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+78,R32,2026-06-30,12:00,2E,2I,AT&T Stadium,Arlington,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+79,R32,2026-06-30,19:00,1A,3CEFHI,Estadio Azteca,Mexico City,Mexico,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+80,R32,2026-07-01,12:00,1L,3EHIJK,Mercedes-Benz Stadium,Atlanta,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+81,R32,2026-07-01,17:00,1D,3BEFIJ,Levi's Stadium,Santa Clara,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+82,R32,2026-07-01,13:00,1G,3AEHIJ,Lumen Field,Seattle,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+83,R32,2026-07-02,19:00,2K,2L,BMO Field,Toronto,Canada,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+84,R32,2026-07-02,12:00,1H,2J,SoFi Stadium,Inglewood,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+85,R32,2026-07-02,20:00,1B,3EFGIJ,BC Place,Vancouver,Canada,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+86,R32,2026-07-03,18:00,1J,2H,Hard Rock Stadium,Miami Gardens,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+87,R32,2026-07-03,20:30,1K,3DEIJL,Arrowhead Stadium,Kansas City,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+88,R32,2026-07-03,13:00,2D,2G,AT&T Stadium,Arlington,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+89,R16,2026-07-04,17:00,W74,W77,Lincoln Financial Field,Philadelphia,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+90,R16,2026-07-04,12:00,W73,W75,NRG Stadium,Houston,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+91,R16,2026-07-05,16:00,W76,W78,MetLife Stadium,East Rutherford,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+92,R16,2026-07-05,18:00,W79,W80,Estadio Azteca,Mexico City,Mexico,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+93,R16,2026-07-06,14:00,W83,W84,AT&T Stadium,Arlington,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+94,R16,2026-07-06,17:00,W81,W82,Lumen Field,Seattle,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+95,R16,2026-07-07,12:00,W86,W88,Mercedes-Benz Stadium,Atlanta,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+96,R16,2026-07-07,13:00,W85,W87,BC Place,Vancouver,Canada,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+97,QF,2026-07-09,16:00,W89,W90,Gillette Stadium,Foxborough,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+98,QF,2026-07-10,12:00,W93,W94,SoFi Stadium,Inglewood,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+99,QF,2026-07-11,17:00,W91,W92,Hard Rock Stadium,Miami Gardens,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+100,QF,2026-07-11,20:00,W95,W96,Arrowhead Stadium,Kansas City,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+101,SF,2026-07-14,14:00,W97,W98,AT&T Stadium,Arlington,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+102,SF,2026-07-15,15:00,W99,W100,Mercedes-Benz Stadium,Atlanta,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+103,Third Place,2026-07-18,17:00,L101,L102,Hard Rock Stadium,Miami Gardens,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+104,Final,2026-07-19,15:00,W101,W102,MetLife Stadium,East Rutherford,USA,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage

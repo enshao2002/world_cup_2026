@@ -1,0 +1,10 @@
+combination_no,qualified_third_groups,slot_vs_1A,slot_vs_1B,slot_vs_1D,slot_vs_1E,slot_vs_1G,slot_vs_1I,slot_vs_1K,slot_vs_1L,is_complete,source_url
+1,EFGHIJKL,3E,3J,3I,3F,3H,3G,3L,3K,partial_example_only,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+2,DFGHIJKL,3H,3G,3I,3D,3J,3F,3L,3K,partial_example_only,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+3,DEGHIJKL,3E,3J,3I,3D,3H,3G,3L,3K,partial_example_only,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+4,DEFHIJKL,3E,3J,3I,3D,3H,3F,3L,3K,partial_example_only,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+5,DEFGIJKL,3E,3G,3I,3D,3J,3F,3L,3K,partial_example_only,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+6,DEFGHJKL,3E,3G,3J,3D,3H,3F,3L,3K,partial_example_only,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+7,DEFGHIKL,3E,3G,3I,3D,3H,3F,3L,3K,partial_example_only,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+8,DEFGHIJL,3E,3G,3J,3D,3H,3F,3L,3I,partial_example_only,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
+9,DEFGHIJK,3E,3G,3J,3D,3H,3F,3I,3K,partial_example_only,https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage
